@@ -1,0 +1,12 @@
+Client: Iceman/master/v4.20142
+
+[usb] pm3 --> hf mf info
+
+[+] UID: DE AD BE EF
+[+] ATQA: 00 04
+[+] SAK: 08 [2]
+
+[=] --- Magic Tag Information
+[=] No magic backdoors detected
+
+[+] Sector 0 key A... FFFFFFFFFFFF

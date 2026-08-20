@@ -1,0 +1,11 @@
+Client: Iceman/master/v4.20142
+
+[usb] pm3 --> hf mf info
+
+[+] UID: 24 D8 2D F1
+[+] ATQA: 00 04
+[+] SAK: 08 [2]
+
+[+] Magic capabilities : Gen 2 / CUID
+
+[+] Prng detection: weak

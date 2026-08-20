@@ -1,0 +1,5 @@
+Client: Iceman/master/v4.20142
+
+[usb] pm3 --> hf 14a info
+[!] Card select failed
+[#] ISO14443A card select failed

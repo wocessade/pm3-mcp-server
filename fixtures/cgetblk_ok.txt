@@ -1,0 +1,2 @@
+[usb] pm3 --> hf mf cgetblk --blk 1
+[+] block: 1 data: 00 11 22 33 44 55 66 77 88 99 AA BB CC DD EE FF

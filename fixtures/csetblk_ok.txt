@@ -1,0 +1,2 @@
+[usb] pm3 --> hf mf csetblk --blk 1 -d 00112233445566778899aabbccddeeff
+[+] Write ( ok )

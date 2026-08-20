@@ -1,0 +1,15 @@
+Client: Iceman/master/v4.20142 2025-03-25 16:18:49
+
+[usb] pm3 --> hf mf info
+
+[=] --- ISO14443-a Information ---------------------
+[+] UID: 11 22 33 44
+[+] ATQA: 00 04
+[+] SAK: 08 [2]
+
+[=] --- Magic Tag Information
+[+] Magic capabilities : Gen 1a
+
+[=] --- Keys Information
+[+] Sector 0 key A... FFFFFFFFFFFF
+[+] Sector 0 key B... FFFFFFFFFFFF

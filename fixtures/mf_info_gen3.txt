@@ -1,0 +1,9 @@
+Client: Iceman/master/v4.20142
+
+[usb] pm3 --> hf mf info
+
+[+] UID: 04 12 19 C3
+[+] ATQA: 00 44
+[+] SAK: 08 [2]
+
+[+] Magic capabilities : Gen 3 / APDU ( possibly )

@@ -1,0 +1,2 @@
+[usb] pm3 --> hf mf gdmsetblk --blk 3 -d a0a1a2a3a4a5ff078069b0b1b2b3b4b5
+[+] Write ( ok )

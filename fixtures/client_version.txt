@@ -1,0 +1,2 @@
+[=] Session log D:/pythonProject/.proxmark3/logs/log_20260803132852.txt
+Client: Iceman/master/v4.20142 2025-03-25 16:18:49 4c1a288da compiler: MinGW 10.2.0 OS:Windows (32b) ARCH:x86

@@ -1,0 +1,2 @@
+[usb] pm3 --> hf mf gen3blk -d 041219c3219316984200e32000000000
+[+] Write ( ok )

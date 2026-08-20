@@ -1,0 +1,3 @@
+[usb] pm3 --> hf mf wrbl --blk 3 -k FFFFFFFFFFFF -d a0a1a2a3a4a5ff078069b0b1b2b3b4b5
+[+] Write ( ok )
+[#] Note: on Gen4 GDM this may still swallow trailer data

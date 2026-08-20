@@ -1,0 +1,3 @@
+[usb] pm3 --> hf mf gdmsetblk --blk 0 -d a0aee99f780804006263646566676869
+[#] Auth error
+[!] Auth error — wrong key / magic auth state for Gen4 GDM sector 0

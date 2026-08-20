@@ -1,0 +1,22 @@
+[=] Session log D:/pythonProject/.proxmark3/logs/log_fixture.txt
+Client: Iceman/master/v4.20142 2025-03-25 16:18:49 4c1a288da compiler: MinGW 10.2.0 OS:Windows (32b) ARCH:x86
+
+[usb] pm3 --> hf mf info
+
+[=] --- ISO14443-a Information ---------------------
+[+] UID: A0 AE E9 9F
+[+] ATQA: 00 04
+[+] SAK: 08 [2]
+
+[=] --- Magic Tag Information
+[+] Magic capabilities : Gen 4 GDM / USCUID (Magic Auth)
+[+] Magic capabilities : Gen 2 / CUID
+
+[=] --- Keys Information
+[+] loaded 59 keys from hardcoded default array
+[+] Sector 0 key A... FFFFFFFFFFFF
+[+] Sector 0 key B... FFFFFFFFFFFF
+[+] Block 0.......... A0 AE E9 9F 78 08 04 00 62 63 64 65 66 67 68 69
+
+[=] --- RNG Information
+[+] Prng... weak

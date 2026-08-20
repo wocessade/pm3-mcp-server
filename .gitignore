@@ -1,0 +1,32 @@
+# Local secrets / site keys — never commit
+keys.local.json
+
+# Proxmark3 runtime artifacts
+.proxmark3/
+*.pm3
+*.dump
+dumps/
+*.eml
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
